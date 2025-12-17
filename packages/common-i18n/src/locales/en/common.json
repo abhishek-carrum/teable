@@ -53,7 +53,9 @@
     "exit": "Exit",
     "next": "Next",
     "previous": "Previous",
-    "select": "Select"
+    "select": "Select",
+    "login": "Login",
+    "useTemplate": "Use template"
   },
   "quickAction": {
     "title": "Quick actions...",

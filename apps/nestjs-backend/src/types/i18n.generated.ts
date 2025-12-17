@@ -242,6 +242,8 @@ export type I18nTranslations = {
             "import": string;
             "expand": string;
             "deleteTip": string;
+            "login": string;
+            "useTemplate": string;
         };
         "quickAction": {
             "title": string;
@@ -2333,6 +2335,7 @@ export type I18nTranslations = {
                 "invalidRequestPath": string;
                 "notAllowedOperation": string;
                 "notAllowedDepartment": string;
+                "templateHeaderInvalid": string;
             };
             "authorityMatrix": {
                 "defaultRoleNotFound": string;
